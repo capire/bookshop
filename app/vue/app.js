@@ -1,6 +1,6 @@
-import { createApp, reactive, ref } from "https://unpkg.com/vue@3/dist/vue.esm-browser.prod.js"
 import cds from './cap.js'
 
+const { createApp, reactive, ref } = globalThis.Vue
 const { GET, POST } = cds.connect.to ('/rest/browse')
 const $ = s => document.querySelector (s)
 

@@ -2,14 +2,16 @@
 <html>
 
 <head>
+  <!-- Vue compiles the DOM template at runtime; existing styles also need inline CSS. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' https://cdn.jsdelivr.net/npm/vue@3.5.48/dist/vue.global.prod.js; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net/npm/primitive-ui@1.5.3/dist/css/main.css; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
   <title> Capire Books </title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primitive-ui/dist/css/main.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primitive-ui@1.5.3/dist/css/main.css" integrity="sha384-DYQaf3H2sBxSAKvzN3k5u1lr47aokrBM4FPlZDsi+h47uz3r0sAOvHHtPJW2TeUR" crossorigin="anonymous">
   <style>
     .hovering tr:hover td { color:cyan; background: #123; cursor: pointer; }
     .succeeded { color:teal; padding-right: 11px; }
     .failed { color:red; padding-right: 11px; }
   </style>
-  <script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.prod.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.5.48/dist/vue.global.prod.js" integrity="sha384-MEKlxmyEkre22xYo0/89HAPNUXQBZzPuW+vG+2gDdv9wGGt0pIVOINMTvMcZBCuy" crossorigin="anonymous"></script>
   <script type="module" src="app.js"></script>
 </head>
 
